@@ -25,6 +25,8 @@ STAGES = {
         "enable_reactions": False,
         "enable_stories": False,
         "enable_groups": False,
+        "enable_contact_sync": False,
+        "enable_use_saved_messages": False,
         "random_breaks": True,
     },
     # Дальше: нагрузку наращивает сама система по возрасту аккаунта.
