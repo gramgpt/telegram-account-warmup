@@ -5,7 +5,7 @@
 запускает прогрев через API [GramGPT](https://gramgpt.io).
 
 Подробный разбор с настройками и скриншотами:
-[Прогрев Telegram аккаунтов: как прогреть без заморозки](https://gramgpt.io/telegram-combine-features/blog/telegram-account-warming).
+[Прогрев Telegram аккаунтов: как прогреть без заморозки](https://gramgpt.io/telegram-combine-features/blog/progrev-telegram-akkauntov).
 
 ## Схема
 
